@@ -33,6 +33,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 ### Online Streaming Clients
 
 - [ArchiveTune](https://github.com/koiverse/ArchiveTune)
+- [AsterTune](https://github.com/yuuichi-s/AsterTune)
 - [AuraMusic](https://github.com/TeamAuraMusic/AuraMusic)
 - [BitChord](https://github.com/kushagrasinghx/BitChord/)
 - [Blazify](https://github.com/rajendra7169/blazify)
@@ -69,6 +70,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 ### Offline Music Players
 
 - [Audiofy](https://github.com/googol-apps/Audiofy)
+- [Audion](https://github.com/dupitydumb/Audion)
 - [Auxio](https://github.com/OxygenCobalt/Auxio)
 - [BoomingMusic](https://github.com/mardous/BoomingMusic)
 - [CuteMusic](https://github.com/sosauce/CuteMusic)
@@ -88,9 +90,15 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 ## iOS Applications
 
+### Online Streaming Clients (iOS)
+
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist)
 - [Spotube](https://github.com/KRTirtho/spotube)
 - [YTMusicUltimate](https://github.com/dayanch96/YTMusicUltimate)
+
+### Offline Music Players (iOS)
+
+- [Audion](https://github.com/dupitydumb/Audion)
 
 ---
 
@@ -116,6 +124,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 #### Offline Music Players (Windows)
 
+- [Audion](https://github.com/dupitydumb/Audion)
 - [Harmonoid](https://github.com/harmonoid/harmonoid)
 - [Nora](https://github.com/Sandakan/Nora)
 
@@ -138,6 +147,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 #### Offline Music Players (macOS)
 
+- [Audion](https://github.com/dupitydumb/Audion)
 - [HiFidelity](https://github.com/rvarunrathod/HiFidelity)
 
 ---
@@ -161,6 +171,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 #### Offline Music Players (Linux)
 
+- [Audion](https://github.com/dupitydumb/Audion)
 - [Harmonoid](https://github.com/harmonoid/harmonoid)
 - [Supersonic](https://github.com/dweymouth/supersonic)
 - [Tauon Music Box](https://github.com/Taiko2k/TauonMusicBox)
