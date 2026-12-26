@@ -53,6 +53,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [Muzza](https://github.com/Maloy-Android/Muzza)
 - [NomaTune](https://github.com/Shahdullah/NomaTune)
 - [N-Zik](https://github.com/N-Zik-Group/N-Zik)
+- [Pulse](https://github.com/its-ashutosh-pathak/Pulse)
 - [RiPlay](https://github.com/fast4x/RiPlay)
 - [SaavnMp3](https://github.com/harshshah6/SaavnMp3-Android)
 - [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
@@ -83,6 +84,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [OnePlayer](https://github.com/googol-apps/OnePlayer)
 - [Phonograph Plus](https://github.com/chr56/Phonograph_Plus)
 - [Pixel Player OSS](https://github.com/PixelPlayerHQ/PixelPlayerOSS)
+- [Pulse](https://github.com/its-ashutosh-pathak/Pulse)
 - [Retro Music Player](https://github.com/RetroMusicPlayer/RetroMusicPlayer)
 - [Rhythm](https://github.com/cromaguy/Rhythm)
 
@@ -117,6 +119,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [muffon](https://github.com/staniel359/muffon)
 - [Nuclear](https://github.com/nukeop/nuclear)
 - [Pear Desktop](https://github.com/pear-devs/pear-desktop)
+- [Pulse](https://github.com/its-ashutosh-pathak/Pulse)
 - [RiPlay](https://github.com/fast4x/RiPlay)
 - [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 - [sonora](https://github.com/sonorahq/sonora)
@@ -127,6 +130,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [Audion](https://github.com/dupitydumb/Audion)
 - [Harmonoid](https://github.com/harmonoid/harmonoid)
 - [Nora](https://github.com/Sandakan/Nora)
+- [Pulse](https://github.com/its-ashutosh-pathak/Pulse)
 
 ---
 
@@ -141,6 +145,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [muffon](https://github.com/staniel359/muffon)
 - [Nuclear](https://github.com/nukeop/nuclear)
 - [Pear Desktop](https://github.com/pear-devs/pear-desktop)
+- [Pulse](https://github.com/its-ashutosh-pathak/Pulse)
 - [RiPlay](https://github.com/fast4x/RiPlay)
 - [sonora](https://github.com/sonorahq/sonora)
 - [Spotube](https://github.com/KRTirtho/spotube)
@@ -165,6 +170,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [muffon](https://github.com/staniel359/muffon)
 - [Nuclear](https://github.com/nukeop/nuclear)
 - [Pear Desktop](https://github.com/pear-devs/pear-desktop)
+- [Pulse](https://github.com/its-ashutosh-pathak/Pulse)
 - [RiPlay](https://github.com/fast4x/RiPlay)
 - [sonora](https://github.com/sonorahq/sonora)
 - [Spotube](https://github.com/KRTirtho/spotube)
