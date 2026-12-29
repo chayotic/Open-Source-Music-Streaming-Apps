@@ -122,6 +122,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [SimpMusic](https://github.com/maxrave-dev/SimpMusic)
 - [sonora](https://github.com/sonorahq/sonora)
 - [Spotube](https://github.com/KRTirtho/spotube)
+- [Zenith](https://github.com/tonieninja/zenith-player)
 
 #### Offline Music Players (Windows)
 
@@ -145,6 +146,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [RiPlay](https://github.com/fast4x/RiPlay)
 - [sonora](https://github.com/sonorahq/sonora)
 - [Spotube](https://github.com/KRTirtho/spotube)
+- [Zenith](https://github.com/tonieninja/zenith-player)
 
 #### Offline Music Players (macOS)
 
@@ -169,6 +171,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [RiPlay](https://github.com/fast4x/RiPlay)
 - [sonora](https://github.com/sonorahq/sonora)
 - [Spotube](https://github.com/KRTirtho/spotube)
+- [Zenith](https://github.com/tonieninja/zenith-player)
 
 #### Offline Music Players (Linux)
 
