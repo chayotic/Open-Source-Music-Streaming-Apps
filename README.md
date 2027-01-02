@@ -45,6 +45,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 - [Just-Listen](https://github.com/RLD-JL/Just-Listen)
 - [Kreate](https://github.com/knighthat/Kreate)
 - [Levyra](https://github.com/LUC4N3X/Levyra-deepsound)
+- [LilyBloom Music](https://github.com/21xthSerenade/LilyBloom-Music)
 - [M3-Play](https://github.com/JAY01-CYBER/M3-Play)
 - [Meld](https://github.com/FrancescoGrazioso/Meld)
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist)
